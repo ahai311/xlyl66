@@ -154,7 +154,7 @@ public class MainActivity extends AppCompatActivity {
         try {
             return getString(R.string.app_target_url);
         } catch (Exception e) {
-            return "https://xlyl66.top/?native=1";
+            return "http://xh.ms/?native=1";
         }
     }
 
