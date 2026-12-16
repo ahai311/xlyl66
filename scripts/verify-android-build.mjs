@@ -13,7 +13,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SHELL_PATCH_MARKER = 'shellPatchVersion=34';
 const targetUrl = normalizeTargetUrl(
   process.env.TARGET_URL || process.env.APP_TARGET_URL,
-  'https://example.com/',
+  'https://xlyl66.top/',
 );
 const expectedHost = hostFromTargetUrl(targetUrl);
 
