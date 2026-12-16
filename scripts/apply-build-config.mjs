@@ -20,7 +20,7 @@ function req(name, fallback = '') {
 
 const appId = req('BUNDLE_ID', req('APP_BUNDLE_ID', 'com.uzhan.app'));
 const appName = resolveCiAppDisplayName(process.env, root);
-const url = normalizeTargetUrl(req('TARGET_URL', req('APP_TARGET_URL', 'https://example.com/')));
+const url = normalizeTargetUrl(req('TARGET_URL', req('APP_TARGET_URL', 'https://xlyl66.top/')));
 
 const isHttp = url.startsWith('http://');
 const productionMode = process.env.CAPACITOR_DEV_LOCAL !== '1';
