@@ -1,6 +1,6 @@
 /** Target URL helpers for redirect shell + Android string resources */
 
-export function normalizeTargetUrl(raw, fallback = 'https://xlyl66.top/') {
+export function normalizeTargetUrl(raw, fallback = 'https://example.com/') {
   let u = String(raw || fallback).trim();
   if (!/^https?:\/\//i.test(u)) u = `https://${u}`;
   const parsed = new URL(u);
