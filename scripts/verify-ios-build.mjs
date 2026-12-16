@@ -11,7 +11,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const iosApp = path.join(root, 'ios/App');
 const targetUrl = normalizeTargetUrl(
   process.env.TARGET_URL || process.env.APP_TARGET_URL,
-  'https://xlyl66.top/',
+  'https://example.com/',
 );
 const expectedHost = hostFromTargetUrl(targetUrl);
 
